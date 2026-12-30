@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/APW-Labs/.github/main/profile/apwl.jpg" width="100%" alt="APW Labs banner" />
+<img src="https://raw.githubusercontent.com/apwlabs/.github/main/profile/apwl.jpg" width="100%" alt="APW Labs banner" />
 
 <br />
 
@@ -110,7 +110,7 @@ Porting a ROM, writing a microservice, shipping a desktop tool, squeezing a mode
 
 <br />
 
-[![GitHub](https://img.shields.io/badge/GitHub-APW--Labs-FF1493?style=for-the-badge&labelColor=1a1a1a&logo=github&logoColor=white)](https://github.com/APW-Labs)
+[![GitHub](https://img.shields.io/badge/GitHub-APW--Labs-FF1493?style=for-the-badge&labelColor=1a1a1a&logo=github&logoColor=white)](https://github.com/apwlabs)
 [![Community](https://img.shields.io/badge/Community-AndroidPortWorld-FF1493?style=for-the-badge&labelColor=1a1a1a&logo=android&logoColor=white)](https://github.com/AndroidPortWorld)
 
 [![linkedin](https://img.shields.io/badge/linkedin-join-FF1493?style=for-the-badge&labelColor=1a1a1a&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/apw-labs)
